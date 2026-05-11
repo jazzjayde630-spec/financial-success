@@ -1,0 +1,251 @@
+/* style.css */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Poppins', sans-serif;
+  background:#f4f4f4;
+  color:#222;
+}
+
+/* HEADER */
+
+header{
+  background:#b7c3d0;
+  text-align:center;
+  padding:30px 20px;
+}
+
+header h1{
+  font-size:48px;
+  font-weight:700;
+}
+
+header p{
+  margin-top:10px;
+  font-size:16px;
+}
+
+/* NAVIGATION */
+
+nav{
+  background:#6f8f6c;
+  padding:18px;
+  text-align:center;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  margin:0 20px;
+  font-weight:600;
+  transition:0.3s;
+}
+
+nav a:hover{
+  color:#dcefd8;
+}
+
+/* HERO */
+
+.hero{
+  text-align:center;
+  padding:90px 20px;
+  background:#f7f7f7;
+}
+
+.hero h2{
+  font-size:50px;
+  margin-bottom:20px;
+}
+
+.hero p{
+  max-width:700px;
+  margin:auto;
+  font-size:18px;
+  line-height:1.7;
+}
+
+.btn{
+  display:inline-block;
+  margin-top:35px;
+  background:#6f8f6c;
+  color:white;
+  padding:15px 35px;
+  border-radius:10px;
+  text-decoration:none;
+  font-weight:600;
+  transition:0.3s;
+}
+
+.btn:hover{
+  background:#5f7b5c;
+  transform:scale(1.05);
+}
+
+/* TEACH SECTION */
+
+.teach{
+  padding:80px 20px;
+  text-align:center;
+}
+
+.teach h2{
+  font-size:42px;
+  margin-bottom:50px;
+}
+
+.cards{
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  flex-wrap:wrap;
+}
+
+.card{
+  background:white;
+  width:300px;
+  padding:35px;
+  border-radius:18px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.1);
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-8px);
+}
+
+.card h3{
+  margin-bottom:20px;
+  font-size:28px;
+}
+
+.card p{
+  line-height:1.7;
+}
+
+/* QUIZZES */
+
+.quiz-section{
+  padding:70px 20px;
+  display:flex;
+  justify-content:center;
+  gap:40px;
+  flex-wrap:wrap;
+}
+
+.quiz-box{
+  background:white;
+  width:400px;
+  padding:40px;
+  border-radius:20px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.1);
+  text-align:center;
+}
+
+.quiz-box h2{
+  margin-bottom:25px;
+}
+
+.question{
+  margin-bottom:25px;
+  font-size:18px;
+}
+
+.quiz-box button{
+  display:block;
+  width:100%;
+  margin:12px 0;
+  padding:14px;
+  border:none;
+  background:#6f8f6c;
+  color:white;
+  border-radius:10px;
+  font-size:16px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.quiz-box button:hover{
+  background:#5f7b5c;
+}
+
+#quiz-result,
+#scam-result{
+  margin-top:20px;
+  font-weight:600;
+}
+
+/* CONTACT */
+
+.contact-section{
+  padding:80px 20px;
+  display:flex;
+  justify-content:center;
+}
+
+.contact-box{
+  background:white;
+  width:500px;
+  padding:40px;
+  border-radius:20px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+.contact-box h2{
+  text-align:center;
+  margin-bottom:30px;
+}
+
+form input,
+form textarea{
+  width:100%;
+  padding:15px;
+  margin-bottom:20px;
+  border:1px solid #ccc;
+  border-radius:10px;
+  font-family:'Poppins', sans-serif;
+}
+
+form textarea{
+  height:150px;
+  resize:none;
+}
+
+form button{
+  width:100%;
+  padding:15px;
+  border:none;
+  background:#6f8f6c;
+  color:white;
+  border-radius:10px;
+  font-size:16px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+form button:hover{
+  background:#5f7b5c;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+  header h1{
+    font-size:36px;
+  }
+
+  .hero h2{
+    font-size:34px;
+  }
+
+  .teach h2{
+    font-size:32px;
+  }
+
+}

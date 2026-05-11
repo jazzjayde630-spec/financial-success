@@ -1,0 +1,83 @@
+<!-- services.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Finance Quizzes</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Finance Quizzes</h1>
+  <p>Test your money knowledge</p>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="services.html">Quizzes</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<section class="quiz-section">
+
+  <div class="quiz-box">
+    <h2>💰 Budget Quiz</h2>
+
+    <p class="question">
+      What should you do first when you get paid?
+    </p>
+
+    <button onclick="correctAnswer()">Save Some Money</button>
+    <button onclick="wrongAnswer()">Spend Everything</button>
+    <button onclick="wrongAnswer()">Buy Random Stuff</button>
+
+    <p id="quiz-result"></p>
+  </div>
+
+  <div class="quiz-box">
+    <h2>🛡 Scam Safety Quiz</h2>
+
+    <p class="question">
+      What is a sign of an online scam?
+    </p>
+
+    <button onclick="correctScam()">Asking for passwords</button>
+    <button onclick="wrongScam()">A trusted bank app</button>
+    <button onclick="wrongScam()">Your school website</button>
+
+    <p id="scam-result"></p>
+  </div>
+
+</section>
+
+<script>
+  function correctAnswer() {
+    document.getElementById("quiz-result").innerHTML =
+      "✅ Correct! Saving first is smart.";
+  }
+
+  function wrongAnswer() {
+    document.getElementById("quiz-result").innerHTML =
+      "❌ Nope! Try again.";
+  }
+
+  function correctScam() {
+    document.getElementById("scam-result").innerHTML =
+      "✅ Correct! Never share passwords.";
+  }
+
+  function wrongScam() {
+    document.getElementById("scam-result").innerHTML =
+      "❌ That's not right.";
+  }
+</script>
+
+</body>
+</html>
